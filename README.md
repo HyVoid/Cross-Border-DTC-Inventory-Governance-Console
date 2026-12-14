@@ -13,8 +13,7 @@ Try the browser version for free. If you need the Excel version, you can buy it 
 >
 > 🌐 **Open in Browser** → [*HTML Live Version*](https://hyvoid.github.io/Cross-Border-DTC-Inventory-Governance-Console/)
 >
-> 📥 **Download Excel Version**  
-> *(GitHub Release / [Website](https://www.theseusworkshop.com/) Download)*
+> 📥 Download Excel → *coming soon*
 
 ---
 
