@@ -882,3 +882,12 @@ Its purpose is straightforward:
 - provide transparent calculations that can be inspected, reproduced, and audited.
 
 Instead of adding another dashboard, the workbook productizes a repeatable inventory planning methodology that can be refreshed in minutes and understood by both operational users and technical reviewers.
+
+## Questions, Feedback & Product Updates
+
+- **Questions:** [Ask a question](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
+- **Ideas:** [Share an idea](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
+- **Product updates:** [Follow product updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
+- **Bug reports:** [Open the bug report form](https://github.com/HyVoid/Cross-Border-DTC-Inventory-Governance-Console/issues/new?template=bug-report.yml)
+
+Please use synthetic or adequately de-identified examples in public issues and discussions.
