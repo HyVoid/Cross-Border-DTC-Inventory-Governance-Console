@@ -840,6 +840,17 @@ Immediately highlights synchronization problems before purchasing decisions rely
 
 ---
 
+## About Theseus Workshop
+
+**Practical Tools for Clearer Business Decisions.**
+
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
+
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
+
+---
+
 ## Other Tools in This Series
 
 These workbooks follow the same design philosophy: lightweight decision-support systems built for recurring operational problems rather than enterprise software replacement.
@@ -890,3 +901,21 @@ Instead of adding another dashboard, the workbook productizes a repeatable inven
 - **Bug reports:** [Open the bug report form](https://github.com/HyVoid/Cross-Border-DTC-Inventory-Governance-Console/issues/new?template=bug-report.yml)
 
 Please use synthetic or adequately de-identified examples in public issues and discussions.
+
+---
+
+## Keep Thinking with Theseus Workshop
+
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
+
+1. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+2. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+3. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
+
+---
+
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
